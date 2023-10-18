@@ -5,5 +5,5 @@ Ons groepje bestaat uit : Akiko Schermer en Abeer Younes. In deze wiki laten we 
 1. [Analyseren](https://github.com/Akikosophia/the-client-website/wiki/1.Analyseren)
 1. [Ontwerpen](https://github.com/Akikosophia/the-client-website/wiki/Ontwerpen)
 1. [Bouwen](https://github.com/Akikosophia/the-client-website/wiki/3.-Bouwen)
-1. Integreren
+1. [Integreren](https://github.com/Akikosophia/the-client-website/wiki/4.-Integreren)
 1. Testen
